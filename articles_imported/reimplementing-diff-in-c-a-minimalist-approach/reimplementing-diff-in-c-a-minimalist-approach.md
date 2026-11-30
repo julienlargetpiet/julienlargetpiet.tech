@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/reimplementing-diff-in-c-a-minimalist-approach.png](../../assets/common_files/thumbnails/reimplementing-diff-in-c-a-minimalist-approach.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/reimplementing-diff-in-c-a-minimalist-approach.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 ## Why Rebuild Something That Already Exists?
 
