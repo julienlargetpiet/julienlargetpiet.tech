@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/simple-compression-algorithm.png](../../assets/common_files/thumbnails/simple-compression-algorithm.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/simple-compression-algorithm.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 **I've just finished implementing a simple text compression algorithm in C++, i will talk about its implementation in this article.**
 
