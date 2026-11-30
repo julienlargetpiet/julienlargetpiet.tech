@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/soundcutr-an-early-attempt-at-voice-extraction-in-audio-files.png](../../assets/common_files/thumbnails/soundcutr-an-early-attempt-at-voice-extraction-in-audio-files.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/soundcutr-an-early-attempt-at-voice-extraction-in-audio-files.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 Think of this article as a small time capsule of my programming journey — proof that everyone starts somewhere, and that projects don’t need to be perfect to be fun and functional.
 
