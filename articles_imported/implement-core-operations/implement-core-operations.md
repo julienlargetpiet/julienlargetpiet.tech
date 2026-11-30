@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/implement-core-operations.png](../../assets/common_files/thumbnails/implement-core-operations.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/implement-core-operations.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 I have just finished developing a library for manipulating numbers so large and/or precise that no conventional datatype can encode them.
 
