@@ -1,5 +1,7 @@
 
-![../assets/common_files/thumbnails/implementing-huffman-encoding-in-haskell.png](../assets/common_files/thumbnails/implementing-huffman-encoding-in-haskell.png)
+<div class="img-loading">
+<img src="../assets/common_files/thumbnails/implementing-huffman-encoding-in-haskell.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 Huffman encoding is one of the foundational algorithms in data compression — elegant, efficient, and entirely
 based on simple mathematical principles.
