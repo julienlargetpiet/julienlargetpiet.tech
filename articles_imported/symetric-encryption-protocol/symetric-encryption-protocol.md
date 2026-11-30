@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/symetric-encryption-protocol.png](../../assets/common_files/thumbnails/symetric-encryption-protocol.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/symetric-encryption-protocol.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 **How i've implemented an original symetric encryption protocol with combinatorial mathematics**
 
