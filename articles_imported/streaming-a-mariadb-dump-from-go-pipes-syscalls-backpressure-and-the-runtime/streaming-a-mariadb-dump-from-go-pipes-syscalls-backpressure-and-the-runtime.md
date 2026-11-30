@@ -1,5 +1,8 @@
 
-![../../assets/common_files/thumbnails/streaming-a-mariadb-dump-from-go-pipes-syscalls-backpressure-and-the-runtime.png](../../assets/common_files/thumbnails/streaming-a-mariadb-dump-from-go-pipes-syscalls-backpressure-and-the-runtime.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/streaming-a-mariadb-dump-from-go-pipes-syscalls-backpressure-and-the-runtime.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
+
 
 We start from a very simple handler:
 
