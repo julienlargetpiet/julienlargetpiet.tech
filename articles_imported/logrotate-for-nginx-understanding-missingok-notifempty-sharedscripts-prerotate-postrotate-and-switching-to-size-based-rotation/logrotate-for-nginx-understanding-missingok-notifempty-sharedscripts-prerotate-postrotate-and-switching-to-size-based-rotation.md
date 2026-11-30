@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/logrotate-for-nginx-understanding-missingok-notifempty-sharedscripts-prerotate-postrotate-and-switching-to-size-based-rotation.png](../../assets/common_files/thumbnails/logrotate-for-nginx-understanding-missingok-notifempty-sharedscripts-prerotate-postrotate-and-switching-to-size-based-rotation.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/logrotate-for-nginx-understanding-missingok-notifempty-sharedscripts-prerotate-postrotate-and-switching-to-size-based-rotation.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 If you run Nginx in production, your access and error logs can grow fast. On most Linux systems, log rotation is handled
 by **logrotate**. It periodically renames log files (e.g. `access.log` → `access.log.1`),
