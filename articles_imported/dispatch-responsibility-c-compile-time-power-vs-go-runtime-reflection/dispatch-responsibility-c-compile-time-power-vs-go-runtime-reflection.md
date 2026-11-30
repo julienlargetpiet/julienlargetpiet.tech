@@ -1,6 +1,8 @@
 
-![../../assets/common_files/thumbnails/dispatch-responsibility-c-compile-time-power-vs-go-runtime-reflection.png](../../assets/common_files/thumbnails/dispatch-responsibility-c-compile-time-power-vs-go-runtime-reflection.png)
- 
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/dispatch-responsibility-c-compile-time-power-vs-go-runtime-reflection.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
+
 When comparing C++ and Go, one of the most interesting differences is not syntax,
 not performance, and not even generics — it is **where the responsibility for dispatch logic lives**.
 
