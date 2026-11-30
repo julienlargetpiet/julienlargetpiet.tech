@@ -1,3 +1,8 @@
+
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/implementing-dataframes-in-c-a-custom-approach-for-high-performance-data-manipulation.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
+
 ## Introduction
 
 When working with data, Python and Pandas dominate the landscape. They provide an intuitive way to load, transform, and analyze datasets. But what if you need the same capabilities **inside a C++ pipeline**, without switching languages, and with full control over memory and type safety?
