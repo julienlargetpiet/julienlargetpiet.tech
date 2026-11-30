@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/an-original-transformation-engine.png](../../assets/common_files/thumbnails/an-original-transformation-engine.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/an-original-transformation-engine.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 In this article i will introduce you, in short, how i've implemented transformation engine XSLT like from scratch (with C++).
 
