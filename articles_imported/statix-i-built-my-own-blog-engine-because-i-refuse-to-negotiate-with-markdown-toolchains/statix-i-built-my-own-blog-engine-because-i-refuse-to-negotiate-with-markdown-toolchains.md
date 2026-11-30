@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/statix-i-built-my-own-blog-engine-because-i-refuse-to-negotiate-with-markdown-toolchains.png](../../assets/common_files/thumbnails/statix-i-built-my-own-blog-engine-because-i-refuse-to-negotiate-with-markdown-toolchains.png)
+ <div class="img-loading">
+<img src="../../assets/common_files/thumbnails/statix-a-static-engine-that-behaves-like-a-dependency-graph.png" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 Let me clarify something immediately.
 
