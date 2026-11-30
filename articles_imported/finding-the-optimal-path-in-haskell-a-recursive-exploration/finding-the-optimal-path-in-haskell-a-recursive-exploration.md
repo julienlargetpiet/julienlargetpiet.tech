@@ -1,4 +1,7 @@
-![](/assets/common_files/roads.png)
+
+<div class="img-loading">
+<img src="/assets/common_files/roads.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 I will explain from my point of view the solution to the following problem [here](https://learnyouahaskell.com/functionally-solving-problems#heathrow-to-london), we explore a recursive approach
 to solving an **optimal path problem** — where at each step, multiple paths are possible, and we must
