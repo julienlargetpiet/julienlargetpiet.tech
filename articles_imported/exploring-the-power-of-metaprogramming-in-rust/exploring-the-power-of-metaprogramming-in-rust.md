@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/exploring-the-power-of-metaprogramming-in-rust.png](../../assets/common_files/thumbnails/exploring-the-power-of-metaprogramming-in-rust.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/exploring-the-power-of-metaprogramming-in-rust.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 # Metaprogramming in Rust: Exploring `macro_rules!` Power
 
