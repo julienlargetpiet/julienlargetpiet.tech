@@ -1,7 +1,6 @@
 
 <div class="img-loading">
-<img src="../../assets/common_files/thumbnails/from-backtracking-to-factorial-coordinates-understanding-permutations-deeply.png" class="portrait-light" onload="this.parentElement.classList.add('loaded')">
-<img src="../../assets/common_files/thumbnails/from-backtracking-to-factorial-coordinates-understanding-permutations-deeply-dark.png" class="portrait-dark" onload="this.parentElement.classList.add('loaded')">
+<img src="../../assets/common_files/thumbnails/from-backtracking-to-factorial-coordinates-understanding-permutations-deeply.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
 </div>
 
 
