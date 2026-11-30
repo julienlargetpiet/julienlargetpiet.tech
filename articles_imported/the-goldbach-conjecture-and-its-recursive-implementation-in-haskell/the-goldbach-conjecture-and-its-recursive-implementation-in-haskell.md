@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/the-goldbach-conjecture-and-its-recursive-implementation-in-haskell.png](../../assets/common_files/thumbnails/the-goldbach-conjecture-and-its-recursive-implementation-in-haskell.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/the-goldbach-conjecture-and-its-recursive-implementation-in-haskell.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 The **Goldbach Conjecture** is one of the oldest unsolved problems in mathematics.
 It states that _every even integer greater than 2 can be expressed as the sum of two prime numbers_.
