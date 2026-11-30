@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/building-an-http-server-in-rust-without-a-framework.png](../../assets/common_files/thumbnails/building-an-http-server-in-rust-without-a-framework.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/building-an-http-server-in-rust-without-a-framework.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 All code excerpts below are **highlights** of the full implementation.
 See the complete source on GitHub:
