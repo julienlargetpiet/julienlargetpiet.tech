@@ -1,11 +1,8 @@
 
-![../../assets/common_files/thumbnails/how-do-they-display-trees-three-layout-algorithms-in-haskell.png](../../assets/common_files/thumbnails/how-do-they-display-trees-three-layout-algorithms-in-haskell.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/how-do-they-display-trees-three-layout-algorithms-in-haskell.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
-![](/assets/common_files/tree1.jpg)
-
-![](/assets/common_files/tree2.jpg)
-
-![](/assets/common_files/tree3.jpg)
 
 When you visualize data structures in a GUI — such as decision trees, syntax trees, or even neural networks —
 one key algorithmic problem hides behind the scenes:
@@ -19,6 +16,14 @@ explore exactly that: how to compute node coordinates for different layout style
 
 In this article, we’ll go through three classic methods of visualizing trees —
 each one balancing symmetry, spacing, and readability differently.
+
+Here are the 3 type we'll discover:
+
+![](/assets/common_files/tree1.jpg)
+
+![](/assets/common_files/tree2.jpg)
+
+![](/assets/common_files/tree3.jpg)
 
 
 ## 1\. Layout Algorithm \#1 — Inorder Positioning (Problem 64)
