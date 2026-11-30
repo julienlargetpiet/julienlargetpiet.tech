@@ -1,6 +1,6 @@
 
 <div class="img-loading">
-<img src="/assets/common_files/finding-the-optimal-path-in-haskell-a-recursive-exploration.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+<img src="/assets/common_files/thumbnails/finding-the-optimal-path-in-haskell-a-recursive-exploration.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
 </div>
 
 I will explain from my point of view the solution to the following problem [here](https://learnyouahaskell.com/functionally-solving-problems#heathrow-to-london), we explore a recursive approach
