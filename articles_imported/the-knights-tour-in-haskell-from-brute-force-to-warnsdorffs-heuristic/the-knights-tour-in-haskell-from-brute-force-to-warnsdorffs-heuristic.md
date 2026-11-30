@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/the-knight-s-tour-in-haskell-from-brute-force-to-warnsdorff-s-heuristic.png](../../assets/common_files/thumbnails/the-knight-s-tour-in-haskell-from-brute-force-to-warnsdorff-s-heuristic.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/the-knight-s-tour-in-haskell-from-brute-force-to-warnsdorff-s-heuristic.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 One of the most fascinating and ancient problems in recreational mathematics is the **Knight’s Tour** — the challenge of moving a chess knight so that it visits every square of an N×N chessboard exactly once.
 
