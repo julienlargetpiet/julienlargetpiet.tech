@@ -1,3 +1,8 @@
+
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/designing-a-column-major-matrix-class-with-row-major-multiplication-optimizations-cpu-gpu.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
+
 When I designed my C++ `Matrix<T>` class for _[Fulgurance](https://github.com/julienlargetpiet/fulgurance)_, I deliberately chose a
 **column-major** memory layout (Fortran/Eigen style). It fits linear algebra conventions
 elegantly: columns are contiguous, column vectors are natural, and transposition and determinant
