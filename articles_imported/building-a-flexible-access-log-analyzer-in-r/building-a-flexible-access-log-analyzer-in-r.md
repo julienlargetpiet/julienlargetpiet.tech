@@ -1,4 +1,7 @@
-![rnginxlog](/assets/common_files/RNGINX.jpg)
+
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/building-a-flexible-access-log-analyzer-in-r.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 In this tutorial, we’ll walk through the design and implementation of a small but powerful R script that analyzes web server access logs — for instance, NGINX or Apache logs — and produces clean, insightful PDF plots of your website’s traffic patterns.
 
@@ -6,7 +9,7 @@ This project demonstrates how to combine `dplyr`, `lubridate`, `ggplot2`, `readr
 
 [repo](https://github.com/julienlargetpiet/R_NGINX_Log_Analyzer)
 
-## 🧰 Overview
+## Overview
 
 The script accepts an access log file, parses and filters it according to date range, regex patterns, and time interval, and then generates a PDF plot summarizing the number of requests per page over time.
 
@@ -24,7 +27,7 @@ Rscript convert.R \
 
 This example analyzes the last 60 hours of requests for three URL patterns (home page, all posts pages, and a search endpoint).
 
-## ⚙️ Command-Line Options
+## Command-Line Options
 
 We use the `optparse` library to handle command-line arguments:
 
@@ -51,7 +54,7 @@ This provides a flexible CLI for selecting:
 - Output file name ( `-o`)
 - Aggregation interval ( `-i`) — by hour, day, week, month, or year
 
-## 🧩 Reading and Parsing the Logs
+## Reading and Parsing the Logs
 
 The log file is read using `readr::read_delim()`:
 
@@ -86,7 +89,7 @@ names(df) <- c("ip", "date", "target")
 
 ```
 
-## 🧼 Filtering Out Unwanted Traffic
+## Filtering Out Unwanted Traffic
 
 In my case, I wanted to exclude my own IP from the analysis — since my repeated testing requests would artificially inflate the traffic.
 
@@ -97,7 +100,7 @@ df <- df[!df$ip %in% excluded_ips, ]
 
 ```
 
-## 🕒 Date Formatting with Locale Fix
+## Date Formatting with Locale Fix
 
 Before parsing the dates, we set the locale for time to `"C"`:
 
@@ -119,7 +122,7 @@ df$date <- as.POSIXct(substring(df$date, 2), format="%d/%b/%Y:%H:%M:%S")
 
 The great thing about `as.POSIXct` is that it can convert entire columns at once — no need for loops.
 
-## ⏱️ Time Interval Logic
+## Time Interval Logic
 
 To support the `--last` and `--interval` options, we define a small dictionary ( `mult_map`) that maps interval letters to seconds:
 
@@ -142,7 +145,7 @@ if (opt$last == 0) {
 
 ```
 
-## 🔍 Regex-Based URL Filtering
+## Regex-Based URL Filtering
 
 One of the most powerful parts of this script is that it allows regex filtering for target URLs.
 
@@ -187,7 +190,7 @@ Here’s what happens step by step:
 - ``Reduce(`|`, ...)`` combines all these logical vectors using the OR operator ( `|`), meaning a row is kept if it matches **any** of the given regex patterns.
 - This approach allows multiple flexible regex filters in a single command-line argument.
 
-## 📅 Aggregating by Time Interval
+## Aggregating by Time Interval
 
 We create another small dictionary to translate shorthand interval options into human-readable units for `lubridate::floor_date()`:
 
@@ -198,7 +201,7 @@ df$date <- floor_date(df$date, unit = interval_map[[opt$interval]])
 
 ```
 
-## 🧩 Grouping URLs by Regex Pattern
+## Grouping URLs by Regex Pattern
 
 Because multiple URLs can match a single regex pattern, we regroup them accordingly:
 
@@ -211,7 +214,7 @@ for (ptrn in patterns) {
 
 ```
 
-## 📊 Aggregating and Plotting
+## Aggregating and Plotting
 
 We use `dplyr` to aggregate the number of hits per page group and time unit:
 
@@ -258,7 +261,7 @@ This is useful because `ggplot2` doesn’t need the data to remain grouped — i
 
 In short, we group the data only to compute the `hits` column, then drop the grouping to simplify plotting. The structure of the dataset remains tidy, with one observation per time point and page group.
 
-## 🤖 Filtering Out Bots
+## Filtering Out Bots
 
 After removing unwanted IP addresses, we can also exclude automated traffic such as bots, crawlers, and scrapers. These tend to generate noise in the analysis by sending large volumes of requests that don’t represent real user visits.
 
@@ -288,7 +291,7 @@ The `grepl(bot_pat, .[[10]])` expression checks whether any of the defined bot k
 
 This ensures that the final analysis focuses exclusively on genuine human traffic, producing cleaner and more meaningful results.
 
-## 🏆 Displaying the Top 5 Most Visited Pages
+## Displaying the Top 5 Most Visited Pages
 
 To complement the time-based traffic visualization, the script now includes an optional feature that displays the **five most visited pages** on the website. This feature can be enabled with the `-m` or `--most` flag.
 
@@ -343,11 +346,11 @@ The resulting chart provides a quick and visually clear summary of your most pop
 
 ![rnginxlog](/assets/common_files/RNGINX2.jpg)
 
-## ✅ Result
+## Result
 
 The result is a color-coded time series chart showing how request volume evolves over time for each URL group — powerful for spotting traffic trends, identifying popular endpoints, or debugging spikes.
 
-## ✨ Key Takeaways
+## Key Takeaways
 
 - `Sys.setlocale("LC_TIME", "C")` is essential for parsing English month abbreviations from NGINX logs.
 - `readr::read_delim()` provides high-speed, type-safe parsing with explicit column control.
