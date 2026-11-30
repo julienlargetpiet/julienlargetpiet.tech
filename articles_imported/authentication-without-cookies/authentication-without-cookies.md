@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/authentication-without-cookies.png](../../assets/common_files/thumbnails/authentication-without-cookies.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/authentication-without-cookies.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 Recently, i've been programming a simple cloud webserver in Go.
 
