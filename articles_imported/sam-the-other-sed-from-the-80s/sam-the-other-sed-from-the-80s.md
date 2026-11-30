@@ -1,7 +1,6 @@
 
 <div class="img-loading">
-<img src="../../assets/common_files/thumbnails/sam-the-other-sed-from-the-80s.png" class="portrait-light" onload="this.parentElement.classList.add('loaded')">
-<img src="../../assets/common_files/thumbnails/sam-the-other-sed-from-the-80s-dark.png" class="portrait-dark" onload="this.parentElement.classList.add('loaded')">
+<img src="../../assets/common_files/thumbnails/sam-the-other-sed-from-the-80s.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
 </div>
 
 ## Prerequisites
