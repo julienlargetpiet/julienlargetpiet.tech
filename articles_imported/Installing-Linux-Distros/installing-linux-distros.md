@@ -3,8 +3,7 @@
 
 <div class="img-loading">
 
-<img src="../../assets/common_files/thumbnails/installing-linux-distros.png" class="portrait-light" onload="this.parentElement.classList.add('loaded')">
-<img src="../../assets/common_files/thumbnails/installing-linux-distros-dark.png" class="portrait-dark" onload="this.parentElement.classList.add('loaded')">
+<img src="../../assets/common_files/thumbnails/installing-linux-distros.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
 
 </div>
 
