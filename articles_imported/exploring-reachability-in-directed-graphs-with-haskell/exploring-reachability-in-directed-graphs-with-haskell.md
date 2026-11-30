@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/exploring-reachability-in-directed-graphs-with-haskell.png](../../assets/common_files/thumbnails/exploring-reachability-in-directed-graphs-with-haskell.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/exploring-reachability-in-directed-graphs-with-haskell.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 # Exploring Reachability in Directed Graphs with Haskell
 
