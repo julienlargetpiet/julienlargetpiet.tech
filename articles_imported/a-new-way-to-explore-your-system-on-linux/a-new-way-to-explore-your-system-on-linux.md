@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/a-new-way-to-explore-your-system-on-linux.png](../../assets/common_files/thumbnails/a-new-way-to-explore-your-system-on-linux.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/a-new-way-to-explore-your-system-on-linux.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 On Linux, productivity often comes from small but powerful tools. `dmenu` and `rofi` are great examples: minimalist application launchers that make your desktop more efficient.
 
