@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/understanding-parenthesis-tokenization-in-haskell.png](../../assets/common_files/thumbnails/understanding-parenthesis-tokenization-in-haskell.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/understanding-parenthesis-tokenization-in-haskell.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 ## Context
 
