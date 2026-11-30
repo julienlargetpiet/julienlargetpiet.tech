@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/building-a-new-determinant-engine-an-iterative-combinatorial-approach.png](../../assets/common_files/thumbnails/building-a-new-determinant-engine-an-iterative-combinatorial-approach.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/building-a-new-determinant-engine-an-iterative-combinatorial-approach.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 One morning, I decided to compute a determinant from scratch — no recursion, no Gaussian elimination,
 no library shortcuts. I wanted to understand what really happens behind the determinant and see if it
