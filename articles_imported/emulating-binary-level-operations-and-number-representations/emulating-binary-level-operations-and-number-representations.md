@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/emulating-binary-level-operations-and-number-representations.png](../../assets/common_files/thumbnails/emulating-binary-level-operations-and-number-representations.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/emulating-binary-level-operations-and-number-representations.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 At the heart of every computer lies a simple truth: everything is binary. Whether you are working with integers, floating-point numbers, or characters, all data is ultimately represented as sequences of 0s and 1s.
 
