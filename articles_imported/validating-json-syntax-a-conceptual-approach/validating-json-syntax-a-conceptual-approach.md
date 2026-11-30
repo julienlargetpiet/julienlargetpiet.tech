@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/validating-json-syntax-a-conceptual-approach.png](../../assets/common_files/thumbnails/validating-json-syntax-a-conceptual-approach.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/validating-json-syntax-a-conceptual-approach.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 In modern systems, JSON has become the de facto standard for exchanging structured data. Its popularity comes from its simplicity and readability. Yet, beneath this apparent simplicity lies a crucial question: how can we be sure that what we call “JSON” actually respects the rules of the format? Parsing alone is not enough — validation is essential.
 
