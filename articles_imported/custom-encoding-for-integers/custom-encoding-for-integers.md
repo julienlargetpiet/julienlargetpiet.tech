@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/custom-encoding-for-integers.png](../../assets/common_files/thumbnails/custom-encoding-for-integers.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/custom-encoding-for-integers.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 Ok, so i had to encode a structured data, a positive integer in this case representing the space for the server to reserve a byte slice for a file content, image, text...
 
