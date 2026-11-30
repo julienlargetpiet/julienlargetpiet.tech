@@ -1,5 +1,7 @@
 
-![../../assets/common_files/thumbnails/unsolved-problem.png](../../assets/common_files/thumbnails/unsolved-problem.png)
+<div class="img-loading">
+<img src="../../assets/common_files/thumbnails/unsolved-problem.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
+</div>
 
 ## Statement and motivation (inspired from pb.93 of 99 Problems in Haskell)
 
