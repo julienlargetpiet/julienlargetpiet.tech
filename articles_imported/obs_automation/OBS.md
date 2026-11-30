@@ -1,7 +1,6 @@
 
 <div class="img-loading">
-<img src="../../assets/common_files/thumbnails/OBS.png" class="portrait-light" onload="this.parentElement.classList.add('loaded')">
-<img src="../../assets/common_files/thumbnails/OBS-dark.png" class="portrait-dark" onload="this.parentElement.classList.add('loaded')">
+<img src="../../assets/common_files/thumbnails/OBS.png" class="thumbnail-img" onload="this.parentElement.classList.add('loaded')">
 </div> 
  
 On `Sun May 17 21:35:37 CEST 2026`, I decided it was time to start a YouTube channel to promote my articles.
