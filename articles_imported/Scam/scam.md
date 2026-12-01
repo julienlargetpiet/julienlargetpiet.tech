@@ -1,4 +1,4 @@
-aa
+
 <center>
 
 <div class="img-loading">
