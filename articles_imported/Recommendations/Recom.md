@@ -15,6 +15,10 @@ Raphael Outhier’s technical blog, mostly focused on low-level programming: C, 
 
 Julia Desmazes’ blog about chip design, ASICs, Verilog, FPGAs and hardware engineering. The articles often follow real projects from design to tapeout, mixing deep technical explanations with the inevitable chaos of actually building hardware.
 
+## [https://www.alexisbouchez.com/](https://www.alexisbouchez.com/)
+
+Alexis Bouchez’s personal blog, where he shares what he is currently working on, what he has learned along the way and sometimes his thoughts on entrepreneurship. One day he is building a podcast search engine, a few weeks later he is recreating Paris for a GTA-like game. I quite like the diversity of his projects and the rather informal way he writes about them.
+
 ## [lukesmith.xyz](https://lukesmith.xyz)
 
 Luke Smith’s personal corner of the web, covering Linux, free and self-hosted software, command-line tools, privacy, languages, books and broader essays about technology and culture. Very opinionated, very personal, and refreshingly far from the usual polished corporate-tech-blog style.
